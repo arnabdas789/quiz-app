@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz App - Arnab Das</title>
+<style>
+body{font-family:sans-serif;background:#1a1a2e;color:#fff;margin:0;padding:20px}
+.box{max-width:420px;margin:auto}h1{text-align:center}
+#q{font-size:21px;margin:25px 0}
+button{display:block;width:100%;padding:15px;margin:10px 0;border:none;border-radius:12px;font-size:17px;background:#16213e;color:#fff;text-align:left}
+#score{text-align:center;opacity:.8}
+</style></head><body><div class="box">
+<h1>Quiz App</h1><div id="score"></div>
+<div id="q"></div><div id="opts"></div>
+<p style="text-align:center;opacity:.6">By Arnab Das</p></div>
+<script>
+let Q=[
+{q:'India ki capital?',o:['Mumbai','Delhi','Kolkata','Chennai'],a:1},
+{q:'2 + 2 x 2 = ?',o:['8','6','4','10'],a:1},
+{q:'HTML ka full form?',o:['Hyper Text Markup Language','High Text Machine','Hyper Tabular','None'],a:0},
+{q:'West Bengal ki capital?',o:['Howrah','Durgapur','Kolkata','Siliguri'],a:2},
+{q:'CSS kis liye hai?',o:['Style','Database','Server','Photo'],a:0},
+{q:'Pani ka formula?',o:['CO2','H2O','O2','NaCl'],a:1}
+];
+let i=0,s=0;
+function show(){
+ if(i>=Q.length){q.textContent='Khatam! Score: '+s+'/'+Q.length;opts.innerHTML='<button onclick="location.reload()">Phir se khelo</button>';score.textContent='';return}
+ score.textContent='Sawal '+(i+1)+'/'+Q.length+' Score: '+s;
+ q.textContent=Q[i].q;
+ opts.innerHTML=Q[i].o.map((o,j)=>'<button onclick="ans('+j+')">'+o+'</button>').join('');
+}
+function ans(j){if(j==Q[i].a)s++;i++;show()}
+show();
+</script></body></html>
