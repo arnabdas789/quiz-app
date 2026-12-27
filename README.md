@@ -1,10 +1,25 @@
-# Quiz App
+<div align="center">
 
-🚀 **Live Demo:** https://arnabdas789.github.io/quiz-app/
+# ⚡ Quiz App
+### Quiz game with score, built with HTML, CSS & JavaScript
 
-![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/quiz-app/)
+<p>
+  <a href="https://arnabdas789.github.io/quiz-app/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
+</p>
 
-Quiz game with score. Built with HTML, CSS & JavaScript by Arnab Das.
+</div>
 
-## Demo
-https://arnabdas789.github.io/quiz-app/
+---
+
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/quiz-app/](https://arnabdas789.github.io/quiz-app/)
+- **Source Code:** [https://github.com/arnabdas789/quiz-app](https://github.com/arnabdas789/quiz-app)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
+
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
